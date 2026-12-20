@@ -1,16 +1,28 @@
-# React + Vite
+# Galería Web — Consumo de API con React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web interactiva construida con React y Vite que consume la API pública [Dog CEO API](https://dog.ceo/dog-api/) para explorar fotografías de perros con filtro por razas y carga progresiva sin duplicados.
 
-Currently, two official plugins are available:
+## Stack Tecnológico
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Frontend:** React 19, JavaScript (JSX), Vite
+- **Estilos:** CSS (`App.css`, `index.css`)
+- **Consumo de datos:** `fetch` API con `async/await` y hooks (`useState`, `useEffect`)
 
-## React Compiler
+## Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Listado dinámico de razas y subrazas:** obtenido desde `GET /api/breeds/list/all`.
+- **Filtrado por raza:** actualiza la galería en tiempo real según la selección del usuario (`Filtro.jsx`).
+- **Carga adicional sin duplicados:** botón para traer 5 nuevas imágenes filtrando URLs repetidas (`traerCincoMas`).
+- **Estados de carga y error:** retroalimentación visual y opción de reintento (`Mensaje.jsx`).
 
-## Expanding the ESLint configuration
+## Ejecución local
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Instala las dependencias:
+   ```bash
+   npm install
+   ```
+2. Inicia el servidor de desarrollo:
+   ```bash
+   npm run dev
+   ```
+3. Abre la dirección que muestre Vite en tu navegador.
